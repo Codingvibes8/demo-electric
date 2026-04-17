@@ -8,11 +8,10 @@ export function CTABanner() {
       {/* Background image */}
       <div className="absolute inset-0">
         <Image
-          src="/images/cta-bg.jpg"
+          src="/new-hero-elect.jpg"
           alt="Professional outdoor lighting installation"
           fill
           className="object-cover"
-          quality={80}
         />
         <div className="absolute inset-0" style={{ background: 'var(--hero-overlay)' }} />
       </div>

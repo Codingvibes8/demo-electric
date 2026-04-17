@@ -70,38 +70,7 @@ export function MapSection() {
               mapId="bf51a910020fa25a" // Example map style ID
               gestureHandling={'greedy'}
               disableDefaultUI={true}
-              styles={[
-                {
-                  featureType: 'all',
-                  elementType: 'labels.text.fill',
-                  stylers: [{ color: '#ffffff' }, { weight: '0.1' }],
-                },
-                {
-                  featureType: 'all',
-                  elementType: 'labels.text.stroke',
-                  stylers: [{ visibility: 'off' }],
-                },
-                {
-                  featureType: 'landscape',
-                  elementType: 'all',
-                  stylers: [{ color: '#0f172a' }],
-                },
-                {
-                  featureType: 'poi',
-                  elementType: 'all',
-                  stylers: [{ visibility: 'off' }],
-                },
-                {
-                  featureType: 'road',
-                  elementType: 'all',
-                  stylers: [{ color: '#1e293b' }],
-                },
-                {
-                  featureType: 'water',
-                  elementType: 'all',
-                  stylers: [{ color: '#020617' }],
-                },
-              ]}
+
             >
               <AdvancedMarker position={CENTER}>
                 <Pin background={'#ef4444'} glyphColor={'#ffffff'} borderColor={'#991b1b'} />

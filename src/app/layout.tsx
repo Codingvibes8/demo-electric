@@ -32,12 +32,6 @@ export const metadata: Metadata = {
     'outdoor lighting installation',
     'flood damage electrical assessment',
   ],
-  manifest: '/manifest.webmanifest',
-  icons: {
-    icon: [
-      { url: '/EJ-logo.png', sizes: '32x32', type: 'image/png' },
-    ],
-  },
   openGraph: {
     title: 'Electric Jamez | Professional Electrical Services | NW2 London',
     description:
